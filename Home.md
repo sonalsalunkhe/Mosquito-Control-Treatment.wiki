@@ -1,11 +1,13 @@
-# Sterling Control Program Options:
+# [Mosquito Control Treatment](http://sterlingpcs.com/treatments/mosquito-treatment.html)
+
+_Sterling Control Program_ -
 
 [Sterling Pest Control Services Pvt. Ltd.](http://www.sterlingpcs.com)  Mumbai, Bangalore makes available program options to suit your needs. A scheduled service every week throughout mosquito season is a worry-free way to control mosquitoes. This service is a combination of spraying Larvicide, IRS and Thermal Fogging. We also offer one-time treatments which are carried out prior to events. These are completed 24-72 hours prior to the event for maximum effectiveness.
 
-Program Features:
+_Program Features:_
 Sterling Pest Control Services Mumbai offer free residential and commercial estimates for our Mosquito Control Program. A thorough inspection is carried out to identify mosquito breeding areas on the property and based on the findings a program is scheduled which is best suited for your property.
 
-Services Offered:
+_Services Offered:_
 [Residential](http://sterlingpcs.com/residential-pest-control-services.html)
 Misting treatment carried out thrice inside the residential apartments, protects against the mosquito menace
 
