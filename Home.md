@@ -44,5 +44,5 @@ Keep grass cut short and well trimmed around the house
 At construction sites, the layer of water on the surface of the concrete, used for concrete curing, should be cleared at least once a week. All other puddles should be cleared regularly. Collections of water in the toilets and closets under construction should also be cleared
 Unused wells and tanks should be closed or destroyed. Wells that are being used and ornamental tanks can be treated with biological larvicides that do not harm the quality of drinking water. Also, these wells should be covered with either mosquito-proof nets or with plastic sheets
 We serve in the following cities - Mumbai, Thane, Bangalore
-Know More :  Sterling Pest Control Services
+Know More :  [Sterling Pest Control Services](http://www.sterlingpcs.com)
 
